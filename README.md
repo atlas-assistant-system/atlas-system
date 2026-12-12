@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/public-png/lockup/lockup-horizontal-dark.png" alt="Atlas" width="100%" />
+  <img src="assets/public-png/atlas-banner.png" alt="Atlas" width="100%" />
 </div>
 
 <div align="center">
