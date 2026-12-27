@@ -19,7 +19,7 @@
 <br />
 
 <div align="center">
-  <span>Java · Gradle · SQLite · JavaScript · HTML · CSS · Git</span>
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=java,gradle,sqlite,js,html,css,git&amp;theme=dark" alt="Java · Gradle · SQLite · JavaScript · HTML · CSS · Git" /></a>
 </div>
 
 ---
