@@ -19,9 +19,7 @@
 <br />
 
 <div align="center">
-  <a href="https://go-skill-icons.vercel.app/">
-    <img src="https://go-skill-icons.vercel.app/api/icons?i=java,gradle,sqlite,js,html,css,git&titles=true" alt="Technology stack" />
-  </a>
+  <span>Java · Gradle · SQLite · JavaScript · HTML · CSS · Git</span>
 </div>
 
 ---
